@@ -35,4 +35,10 @@ Paste `MASTER-PROMPT-FOR-ANTIGRAVITY.md`'s contents into Antigravity along with 
 
 ## Build log
 
-_(Not started — populated by Antigravity as modules are built.)_
+Module 74 — PASS — Desktop and mobile builds completed with real SMA/EMA computations, shift injection, and interactive controls.
+Module 75 — PASS — Desktop and mobile builds completed with real 12-month seasonal index calculation and deseasonalization toggle.
+Module 76 — PASS — Desktop and mobile builds completed with real residual computation, standard deviation scaling, and interactive anomaly thresholding.
+Module 77 — PASS — Desktop and mobile builds completed with real sample ACF and Durbin-Levinson PACF recursion, confidence bands, and lag scatter plot.
+Module 78 — PASS — Desktop and mobile multi-stage builds completed with 6-stage walkthrough, real 2D & 3D PCA eigen-decomposition, per-stage legend, scrubber, auto-play, and mobile layout.
+Module 79 — PASS — Desktop and mobile builds completed with real PCA vs Fisher LDA axis computations, projected histograms, and overlap readout.
+Home page — PASS — Standalone landing page built with module registry, live search, light/dark theme, iframe preview panel (desktop/mobile switch), and back-link to extension homepage.
